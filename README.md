@@ -2,9 +2,9 @@
 
 ![Characters](media/roster_animated.gif)
 
-**100% free** top-down pixel RPG asset pack by **Nika Studio** — 12 animated characters, 224 item icons, dungeon tileset, VFX, UI kit and **35 C# scripts (full RPG kit incl. shop, equipment, abilities, minimap, status effects, procedural dungeon generator)** + a playable demo.
+**100% free** top-down pixel RPG asset pack by **Nika Studio** — 18 animated characters, 224 item icons, dungeon tileset, VFX, UI kit and **35 C# scripts (full RPG kit incl. shop, equipment, abilities, minimap, status effects, procedural dungeon generator)** + a playable demo.
 
-➡ **[Download the full pack FREE on itch.io](https://nikastudio.itch.io/)** ⬅
+➡ **[Download the full pack FREE on itch.io](https://nikastudio.itch.io/fantasy-dungeon-top-down-pixel-rpg-asset-pack-unity-6-urp)** ⬅
 
 ## The C# systems (this repo)
 | Script | What it does |
