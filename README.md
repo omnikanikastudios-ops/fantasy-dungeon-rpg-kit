@@ -1,8 +1,10 @@
-# Fantasy Dungeon — Free Top-Down Pixel RPG Kit (Unity)
+# Fantasy Dungeon — Free Top-Down Pixel-Style RPG Kit (Unity)
 
 ![Characters](media/roster_animated.gif)
 
-**100% free** top-down pixel RPG asset pack by **Nika Studio** — 18 animated characters, 224 item icons, dungeon tileset, VFX, UI kit and **35 C# scripts (full RPG kit incl. shop, equipment, abilities, minimap, status effects, procedural dungeon generator)** + a playable demo.
+**100% free** top-down **pixel-style** RPG asset pack by **Nika Studio** — 18 animated characters, 224 item icons, dungeon tileset, VFX, UI kit and **35 C# scripts (full RPG kit incl. shop, equipment, abilities, minimap, status effects, procedural dungeon generator)** + a playable demo.
+
+> **Honest note on the art:** the sprites are HD *pixel-style* (AI-assisted, hand-curated — fully disclosed), not strict grid pixel art. If you need classic 1px-grid sprites, this isn't that. The value here is the complete, style-consistent kit that runs out of the box — ideal for prototyping and game jams.
 
 ➡ **[Download the full pack FREE on itch.io](https://nikastudio.itch.io/fantasy-dungeon-top-down-pixel-rpg-asset-pack-unity-6-urp)** ⬅
 
